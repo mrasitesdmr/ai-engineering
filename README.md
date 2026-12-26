@@ -2,7 +2,7 @@
 A repository created to learn the fundamentals of Artificial Intelligence (AI).
 
 ## Aşama 1 — Yapay zekânın temelleri
-- [x] 01. Artificial Intelligence, Machine Learning ve Deep Learning arasındaki farklar — [Konu anlatımı](https://mrasitesdmr.github.io/ai-engineering/01.%20Artificial%20Intelligence%2C%20Machine%20Learning%20ve%20Deep%20Learning%20aras%C4%B1ndaki%20farklar/ai-ml-dl.html) · [Özet](01.%20Artificial%20Intelligence%2C%20Machine%20Learning%20ve%20Deep%20Learning%20aras%C4%B1ndaki%20farklar/yapay-zeka-makine-ogrenmesi-derin-ogrenme-farklari.md)
+- [x] 01. Artificial Intelligence, Machine Learning ve Deep Learning arasındaki farklar — [Konu anlatımı](https://mrasitesdmr.github.io/ai-engineering/01.%20Artificial%20Intelligence%2C%20Machine%20Learning%20ve%20Deep%20Learning%20aras%C4%B1ndaki%20farklar/ai-ml-dl.html) · [Özet](https://mrasitesdmr.github.io/ai-engineering/01.%20Artificial%20Intelligence%2C%20Machine%20Learning%20ve%20Deep%20Learning%20aras%C4%B1ndaki%20farklar/yapay-zeka-makine-ogrenmesi-derin-ogrenme-farklari.html)
 - [ ] 02. Generative AI (Üretken Yapay Zekâ)
 - [ ] 03. Neural Networks (Yapay Sinir Ağları)
 - [ ] 04. Training, Inference ve Fine-Tuning
